@@ -70,29 +70,41 @@ A passionate Java Full Stack Developer and fresher seeking software development 
 
 # 🚀 Projects
 
-## 🛒 Fresh Mart – E-Commerce Grocery Store
+## 🛵 RideLink 
 
-A full-stack grocery shopping web application where users can browse products, manage their cart, and place orders.
+RideLink is a smart ride-booking web application built using Java, JSP, Servlets, JDBC, and MySQL, featuring user authentication, ride booking, and ride management functionalities.
 
 ### Technologies Used
 
+- Java
+- Servlets
+- JSP
+- JDBC
+- MySQL
 - HTML
 - CSS
 - JavaScript
-- Python
-- Flask / Django
-- MySQL
+- Bootstrap
+- Maven 
 
 ---
 
-## 🧮 Math Quiz Application
+## 🛒 Lumora – E-Commerce Application
 
-An interactive Python-based quiz application that allows users to solve mathematical questions and receive their scores.
+Lumora is a Spring Boot-based e-commerce backend application featuring REST APIs, JWT authentication, role-based security, and product, cart, and order management using MySQL.
 
 ### Technologies Used
 
-- Python
-- Tkinter
+- Java
+- Spring Boot
+- Spring Security
+- JWT
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Maven
+- REST API
+- Postman
 
 ---
 
